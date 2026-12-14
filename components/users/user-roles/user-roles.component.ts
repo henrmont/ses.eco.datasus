@@ -11,7 +11,7 @@ import { finalize } from 'rxjs';
 
 // Core & Models
 import { ApiResponse } from '../../../../core/models/api-response.model';
-import { MessageService } from '../../../../core/services/message-service';
+import { MessageService } from '../../../../core/services/message.service';
 
 // Services, Models & Local Components
 import { Role } from '../../../../core/models/role.model';

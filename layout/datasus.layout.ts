@@ -23,7 +23,7 @@ import { MatMenuModule } from '@angular/material/menu';
 import { MatDialog, MatDialogRef, MatDialogModule } from '@angular/material/dialog';
 
 // Serviços e Componentes
-import { MessageService } from '../../core/services/message-service';
+import { MessageService } from '../../core/services/message.service';
 import { LoadingComponent } from '../../core/components/loading-component/loading-component';
 import { SigtapService } from '../services/sigtap.service';
 

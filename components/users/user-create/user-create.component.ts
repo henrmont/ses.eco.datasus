@@ -16,7 +16,7 @@ import { MatIconModule } from '@angular/material/icon';
 
 // Core & Models
 import { ApiResponse } from '../../../../core/models/api-response.model';
-import { MessageService } from '../../../../core/services/message-service';
+import { MessageService } from '../../../../core/services/message.service';
 
 // Services, Enums & Local Components
 import { UserService } from '../../../services/user.service';
