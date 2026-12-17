@@ -14,9 +14,12 @@ const guardRoute = (
   data: { permission, types },
 });
 
+// A rota '' (/principal/datasus) não fica aqui: ela é tratada no app.routes.ts
+// e abre o dashboard do DATASUS fora do DatasusLayout.
 export const datasusRoutes: Routes = [
+  // Página inicial do módulo, DENTRO do DatasusLayout: /principal/datasus/inicio
   {
-    path: '',
+    path: 'inicio',
     loadComponent: () => import('../pages/index-page/index.page').then((m) => m.IndexPage),
   },
   guardRoute(
@@ -37,5 +40,7 @@ export const datasusRoutes: Routes = [
     'sigtap listar',
     [Professionals.SIGTAP]
   ),
-  { path: '**', redirectTo: '', pathMatch: 'full' },
+
+  // URL desconhecida dentro do DATASUS volta para a página inicial do módulo
+  { path: '**', redirectTo: 'inicio' },
 ];
